@@ -1,5 +1,7 @@
 # Credit Card Fraud Detection
 
+**Live Demo:** [Test the App on Streamlit](https://your-app-name.streamlit.app)
+
 An end-to-end machine learning project that detects fraudulent credit card transactions on a highly imbalanced dataset (0.17% fraud rate) and wraps the winning model in an interactive Streamlit web app.
 
 ## Key Highlights & Engineering Decisions
