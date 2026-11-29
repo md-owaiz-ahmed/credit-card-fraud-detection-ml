@@ -1,0 +1,15 @@
+# Ignore the large Kaggle dataset (keep sample_transactions.csv)
+Creditcard.csv/
+creditcard.csv
+
+# Ignore Python cache and virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Ignore VS Code and OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
